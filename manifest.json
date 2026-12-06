@@ -1,10 +1,10 @@
 {
   "chatgpt": {
     "name": "ChatGPT",
-    "count": 24,
+    "count": 28,
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list",
     "default": "proxy",
-    "sha256": "28f16333319dcfaa4af199b8c66c49be96481d5db0a59d3520667d1ad7eec66d",
+    "sha256": "7a9d97748e0e74a3eaf8c8bf1ed9eddb37c51d33cd5e181d41a900c9360c72a0",
     "build": "upstream"
   },
   "claude": {
