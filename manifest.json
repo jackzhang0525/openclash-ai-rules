@@ -17,10 +17,10 @@
   },
   "gemini": {
     "name": "Gemini",
-    "count": 51,
+    "count": 58,
     "source": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list",
     "default": "proxy",
-    "sha256": "fa3f81ffd3440f81f17bf5f7fc5d23c05844e6a0b79b2a1c7b02c1da28480976",
+    "sha256": "272b2fd62138a12b3a02247f40b7c4eacb9bb9373c36e70d07d600ae143b5041",
     "build": "upstream"
   },
   "copilot": {
